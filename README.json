@@ -156,6 +156,27 @@
                     },
                     {
                       "node_type": "item",
+                      "title": "Towards Open Set 3D Learning: A Benchmark on Object Point Clouds",
+                      "description": ". Antonio Alliegro, Francesco Cappio Borlino, Tatiana Tommasi. (ArXiv 2022). [code].",
+                      "children": [],
+                      "repo_info": {
+                        "archived": false,
+                        "description": null,
+                        "homepage": null,
+                        "id": 501774775,
+                        "language": "Python",
+                        "license": null,
+                        "last_commit": "2022-10-27T01:05:57Z",
+                        "open_issues": 1,
+                        "owner": "antoalli",
+                        "repo": "3D_OS",
+                        "stars": 38,
+                        "topics": []
+                      },
+                      "first_seen": "2026-08-28T13:37:58.290Z"
+                    },
+                    {
+                      "node_type": "item",
                       "title": "DenseHybrid: Hybrid Anomaly Detection for Dense Open-set Recognition",
                       "description": ". Matej Grcić, Petra Bevandić, Siniša Šegvić. (ECCV 2022). [code].",
                       "children": [],
@@ -171,27 +192,6 @@
                         "owner": "matejgrcic",
                         "repo": "DenseHybrid",
                         "stars": 38,
-                        "topics": []
-                      },
-                      "first_seen": "2026-08-28T13:37:58.290Z"
-                    },
-                    {
-                      "node_type": "item",
-                      "title": "Towards Open Set 3D Learning: A Benchmark on Object Point Clouds",
-                      "description": ". Antonio Alliegro, Francesco Cappio Borlino, Tatiana Tommasi. (ArXiv 2022). [code].",
-                      "children": [],
-                      "repo_info": {
-                        "archived": false,
-                        "description": null,
-                        "homepage": null,
-                        "id": 501774775,
-                        "language": "Python",
-                        "license": null,
-                        "last_commit": "2022-10-27T01:05:57Z",
-                        "open_issues": 1,
-                        "owner": "antoalli",
-                        "repo": "3D_OS",
-                        "stars": 37,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T13:37:58.290Z"
@@ -1320,10 +1320,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T16:02:30Z",
-                    "open_issues": 2023,
+                    "open_issues": 2025,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39572,
+                    "stars": 39583,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -1729,7 +1729,7 @@
                     "open_issues": 3,
                     "owner": "silvia1993",
                     "repo": "ROS",
-                    "stars": 41,
+                    "stars": 42,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:37:58.290Z"
@@ -1839,7 +1839,7 @@
                     "open_issues": 83,
                     "owner": "JonathonLuiten",
                     "repo": "TrackEval",
-                    "stars": 1282,
+                    "stars": 1283,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:37:58.290Z"
@@ -1993,7 +1993,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:39:32.855Z",
+    "last_updated": "2026-11-29T09:41:51.102Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers & resources linked to open set recognition, out-of-distribution, open set domain adaptation and open world recognition",
