@@ -74,7 +74,7 @@
                         "open_issues": 5,
                         "owner": "sgvaze",
                         "repo": "osr_closed_set_all_you_need",
-                        "stars": 304,
+                        "stars": 305,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T13:37:58.290Z"
@@ -1319,11 +1319,11 @@
                     "id": 151619717,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T16:02:30Z",
+                    "last_commit": "2026-11-30T23:25:38Z",
                     "open_issues": 2026,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39600,
+                    "stars": 39625,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -1348,7 +1348,7 @@
                     "open_issues": 5,
                     "owner": "hendrycks",
                     "repo": "outlier-exposure",
-                    "stars": 573,
+                    "stars": 572,
                     "topics": [
                       "anomaly",
                       "anomaly-detection",
@@ -1839,7 +1839,7 @@
                     "open_issues": 83,
                     "owner": "JonathonLuiten",
                     "repo": "TrackEval",
-                    "stars": 1284,
+                    "stars": 1285,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:37:58.290Z"
@@ -1993,7 +1993,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:51:56.567Z",
+    "last_updated": "2026-12-01T18:23:29.474Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers & resources linked to open set recognition, out-of-distribution, open set domain adaptation and open world recognition",
